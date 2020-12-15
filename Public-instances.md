@@ -1,4 +1,4 @@
-Here's a list of public free-to-use instances.
+Here's a list of public free-to-use instances:
 
 
 | URL  | Owner | Production-ready | Uptime |
@@ -6,4 +6,4 @@ Here's a list of public free-to-use instances.
 | https://botapi.giuseppem99.xyz  | [giuseppeM99](https://github.com/giuseppem99) | ✅ | [↗️](https://stats.uptimerobot.com/x8lNlcJyoR/786671968) |
 
 
-You can check the instances uptime [here](https://stats.uptimerobot.com/x8lNlcJyoR).
+You can check the uptime [here](https://stats.uptimerobot.com/x8lNlcJyoR).
